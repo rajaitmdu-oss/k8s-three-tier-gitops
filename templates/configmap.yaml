@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata: 
+  name: backend-config
+data:
+  MONGO_HOST: {{ .Values.config.MONGO_HOST | quote }} 
+  MONGO_PORT: {{ .Values.config.MONGO_PORT | quote }} 
